@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мини-дневник настроения</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <h1 class="title">📝 Мини-дневник настроения</h1>
+            <p class="subtitle">Отмечайте своё настроение каждый день</p>
+        </header>
+
+        <div class="container">
+            <div class="mood-selector">
+                <h2 class="mood-title">Какое у вас настроение сегодня?</h2>
+                <p class="date" id="currentDate"></p>
+                
+                <div class="moods-grid" id="moodsGrid">
+                </div>
+                
+                <div class="selected-mood" id="selectedMood" style="display: none;">
+                    <p>Вы выбрали: <span class="selected-emoji" id="selectedEmoji"></span></p>
+                    <p class="success-message">Настроение сохранено!</p>
+                </div>
+            </div>
+
+            <div class="mood-history">
+                <div class="history-header">
+                    <h2 class="history-title">История настроений</h2>
+                    <button class="clear-button" id="clearHistory">Очистить историю</button>
+                </div>
+                
+                <div class="history-list" id="historyList">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
